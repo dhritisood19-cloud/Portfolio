@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LinkedIn — Creator Visibility · Dhriti Sood</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="_case.css">
+</head>
+<body>
+
+<nav class="case-nav">
+  <a href="../portfolio.html">← back to portfolio</a>
+  <div class="breadcrumb">project · <b>LinkedIn / Creator Visibility</b></div>
+</nav>
+
+<header class="case-head">
+  <div class="case-wrap">
+    <span class="tag">PRD · Fellowship</span>
+    <h1>Helping niche creators<br><span class="serif">stay visible on LinkedIn.</span></h1>
+    <p class="deck">A PRD written as part of the NextLeap PM Fellowship — selected as Top PM Fellow from a cohort of 600+. The brief: design a system that protects long-tail creator distribution after each LinkedIn ranking refresh.</p>
+    <div class="meta">
+      <div><div class="lbl">Type</div><div class="val">PRD · written artifact</div></div>
+      <div><div class="lbl">Context</div><div class="val">NextLeap PMF</div></div>
+      <div><div class="lbl">Date</div><div class="val">Feb 2025</div></div>
+      <div><div class="lbl">Recognition</div><div class="val">Top PM Fellow</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="case-wrap">
+  <div class="tldr">
+    <div class="item"><div class="v blue">600+</div><div class="l">cohort size</div></div>
+    <div class="item"><div class="v">Top 5%</div><div class="l">PM Fellow rank</div></div>
+    <div class="item"><div class="v">3 surfaces</div><div class="l">designed end-to-end</div></div>
+    <div class="item"><div class="v green">5 KPIs</div><div class="l">measurement plan</div></div>
+  </div>
+</div>
+
+<main class="case-body">
+  <div class="case-wrap">
+
+    <section>
+      <div class="section-eyebrow">The problem</div>
+      <h2>Niche creators are caught in a ranking lottery.</h2>
+      <p>LinkedIn's feed ranking refreshes prioritize professional relevance and engagement velocity. For creators with deep but small audiences (think: niche operators, IC engineers, HR specialists), each refresh meaningfully redistributes reach — usually away from them. The result is a creator funnel that <b>over-rewards generalists and under-rewards expertise</b>.</p>
+      <blockquote>“I post the same kind of stuff. One week 8K impressions, next week 600. I don't know what to optimize for.” — interview with a 4K-follower IC creator</blockquote>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">Goals</div>
+      <h2>Protect long-tail creators without breaking the feed.</h2>
+      <ul>
+        <li><b>Primary:</b> reduce week-over-week reach variance for creators with &lt;10K followers by 30%.</li>
+        <li><b>Secondary:</b> lift posting frequency among at-risk creators (DAU among posters) by 12%.</li>
+        <li><b>Guardrail:</b> no measurable drop in feed CTR for the median consumer.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">Proposed solution</div>
+      <h2>Three surfaces. One signal.</h2>
+      <p>The PRD proposes a new <b>creator-stage signal</b> — a per-creator value capturing audience depth (consumption-per-follower) rather than audience size. This signal becomes a soft input into ranking and an explicit input into two recovery surfaces.</p>
+
+      <div class="hypo-tree">
+        <div class="root">If we surface niche-creator value to the ranker → variance falls without hurting consumption</div>
+        <div class="branches">
+          <div class="branch win">
+            <div class="h">Signal</div>
+            <div class="t">Creator-stage = f(consumption-depth, topical specificity, audience overlap)</div>
+          </div>
+          <div class="branch">
+            <div class="h">Surface 1</div>
+            <div class="t">"Topics you go deep on" — recovery shelf in feed for at-risk creators</div>
+          </div>
+          <div class="branch">
+            <div class="h">Surface 2</div>
+            <div class="t">Creator dashboard — variance &amp; reach explainability</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout-box">
+        <div class="h">Why this isn't just "boost niche creators"</div>
+        <p>A flat boost trades creator variance for consumer relevance. The creator-stage signal is multiplicative on top of existing ranking — it only moves a creator up when consumption-depth predicts the consumer would have wanted them anyway.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">Measurement plan</div>
+      <h2>Five KPIs, one experiment.</h2>
+      <ul>
+        <li><b>Reach variance (W/W)</b> for creators with &lt;10K followers — primary success metric.</li>
+        <li><b>Posts per active creator</b> — does protection encourage more posting?</li>
+        <li><b>Median feed CTR</b> — guardrail; must not move negatively.</li>
+        <li><b>Follower-to-engagement ratio</b> — quality of inbound.</li>
+        <li><b>Creator NPS (in-product survey)</b> — ground truth.</li>
+      </ul>
+      <p>Rolled out as a 3-arm split (control / signal-only ranking / signal + recovery surface) at 1% then 5% of the creator graph, with a 4-week measurement window.</p>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">Risks &amp; mitigations</div>
+      <h2>What could go wrong.</h2>
+      <div class="experiment"><div class="name">Gaming the signal<span class="desc">Creators artificially narrow topics</span></div><div class="lift">Mitigation</div><div class="status">decay window</div></div>
+      <div class="experiment"><div class="name">Consumer relevance loss<span class="desc">Niche content fatigue</span></div><div class="lift">Mitigation</div><div class="status">CTR guardrail</div></div>
+      <div class="experiment"><div class="name">Cold-start creators excluded<span class="desc">No depth signal yet</span></div><div class="lift">Mitigation</div><div class="status">prior on category</div></div>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">What I learned</div>
+      <h2>Writing for engineers, not for shelves.</h2>
+      <p>The temptation in fellowship PRDs is to perform. The artifact that won was the one that <b>could be implemented on Monday</b>: pre-defined signals, named tables, an experiment design that didn't require new infra. The serif paragraphs came last.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="case-foot">
+  <div class="case-wrap" style="display:flex; justify-content:space-between; align-items:center; gap: 24px; flex-wrap: wrap;">
+    <div class="other">Next case study →</div>
+    <a href="traya-retention.html" class="next">Traya · O1 → O2 Retention <span class="arrow">→</span></a>
+  </div>
+</footer>
+
+</body>
+</html>

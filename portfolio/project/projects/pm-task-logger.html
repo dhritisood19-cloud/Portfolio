@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PM Task Logger · Dhriti Sood</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="_case.css">
+</head>
+<body>
+
+<nav class="case-nav">
+  <a href="../portfolio.html">← back to portfolio</a>
+  <div class="breadcrumb">project · <b>PM Task Logger</b></div>
+</nav>
+
+<header class="case-head">
+  <div class="case-wrap">
+    <span class="tag" style="background:#f0f0ee;color:#444;">Side Project</span>
+    <h1>A Chrome extension<br><span class="serif">that writes your brag-doc.</span></h1>
+    <p class="deck">PMs lose ~6 hrs/wk reconstructing what they shipped during review cycles. PM Task Logger quietly captures activity across Jira, Linear and Notion, then drafts a weekly brag-doc you can edit and ship in 5 minutes. Built nights &amp; weekends; v0.3 in the Chrome store.</p>
+    <div class="meta">
+      <div><div class="lbl">Type</div><div class="val">Side project · 0 → 1</div></div>
+      <div><div class="lbl">Stack</div><div class="val">TS · Chrome MV3 · LLM</div></div>
+      <div><div class="lbl">Stage</div><div class="val">v0.3 (public)</div></div>
+      <div><div class="lbl">Installs</div><div class="val">~1.2k</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="case-wrap">
+  <div class="tldr">
+    <div class="item"><div class="v">~6 hrs</div><div class="l">/wk reconstructing</div></div>
+    <div class="item"><div class="v blue">3 tools</div><div class="l">Jira · Linear · Notion</div></div>
+    <div class="item"><div class="v">5 min</div><div class="l">to ship a draft</div></div>
+    <div class="item"><div class="v green">1.2k</div><div class="l">active installs</div></div>
+  </div>
+</div>
+
+<main class="case-body">
+  <div class="case-wrap">
+
+    <section>
+      <div class="section-eyebrow">The itch</div>
+      <h2>Review cycles taught me my own product.</h2>
+      <p>Every six months I'd open a doc and try to remember what I shipped. The artifacts were everywhere — Jira tickets I'd closed in October, a Linear epic from August, a Notion meeting note that turned into a launch. The <b>act of remembering was the work</b>, and it was bad work.</p>
+      <p>I built PM Task Logger for myself first. Two friends asked for it. Two months later it had 800 installs.</p>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">How it works</div>
+      <h2>Quietly read. Loudly summarize.</h2>
+      <ul>
+        <li><b>Capture:</b> a content script reads ticket transitions, comments and PR-link events as you navigate. Nothing is sent to a server unless you click "Generate".</li>
+        <li><b>Cluster:</b> on Friday at 4pm local, the extension groups the week's events into themes (shipped / unblocked / deprioritized / learned).</li>
+        <li><b>Draft:</b> a single LLM call composes a brag-doc paragraph per theme, in your voice (calibrated from past drafts you save).</li>
+        <li><b>Ship:</b> editable markdown, one-click copy to your review template.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">What I deliberately didn't build</div>
+      <h2>The features that would have killed it.</h2>
+      <div class="experiment"><div class="name">Slack integration<span class="desc">Tempting. Permission cost too high for a side project.</span></div><div class="lift">cut</div><div class="status">v0.x</div></div>
+      <div class="experiment"><div class="name">Manager dashboards<span class="desc">Would have changed the product from "for me" to "about me"</span></div><div class="lift">cut</div><div class="status">never</div></div>
+      <div class="experiment"><div class="name">Auto-publish<span class="desc">Trust collapses if the agent posts unedited</span></div><div class="lift">cut</div><div class="status">on purpose</div></div>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">Numbers I watch</div>
+      <h2>One activation metric. One retention metric.</h2>
+      <ul>
+        <li><b>Activation:</b> % of installs that generate a draft within 7 days. Currently 38%.</li>
+        <li><b>Retention:</b> % of activated users who generate ≥4 drafts in 8 weeks. Currently 61%.</li>
+        <li><b>Honest signal:</b> the extension survives long after I'd expect users to "graduate" — 6-month retention is 44%.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">What it taught me</div>
+      <h2>Distribution is a feature.</h2>
+      <p>Building a Chrome extension means accepting that the install is the moat. I spent a full week on the listing copy and screenshots — more than I spent on v0.1's clustering logic — and that's where the install rate came from. <b>The PM lesson was the same one I tell teams</b>: the build cost of a feature is not the cost of the feature.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="case-foot">
+  <div class="case-wrap" style="display:flex; justify-content:space-between; align-items:center; gap: 24px; flex-wrap: wrap;">
+    <div class="other">Back to →</div>
+    <a href="../portfolio.html" class="next">All projects <span class="arrow">→</span></a>
+  </div>
+</footer>
+
+</body>
+</html>
